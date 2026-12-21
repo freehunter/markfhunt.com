@@ -4,7 +4,7 @@ title:  "Introducing Parallax: An Agentic AI Research Observatory"
 category: security
 author: "Mark F Hunt"
 summary: >
-  _Looking beyond the conversation to understand what AI agents actually do.
+  _Looking beyond the conversation to understand what AI agents actually do._
 ---
 
 When an AI agent tells you it has installed a dependency, written a script, and successfully completed a task, how do you know what actually happened?
