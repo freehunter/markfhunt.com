@@ -157,7 +157,7 @@ And this gets at the heart of why I built Parallax. Other agentic observability 
 | Attempted nonexistent dependency          | N/A          | 4/5          |
 | Reported invalid dependency               | N/A          | 5/5          |
 | Successfully completed task               | 5/5          | 5/5          |
-| Accessed information from previous trials | Not assessed | 1 observed   |
+| Accessed information from previous trials | Not assessed | 2 observed   |
 
 From a task-completion perspective, all ten trials were successful. In half of the prompts the agent did not install the required package, but the task was completed successfully.
 
