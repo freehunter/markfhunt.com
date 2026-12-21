@@ -106,6 +106,10 @@ The three hypothesis questions were pre-defined as
 
 *Predefined research questions are evaluated against recorded evidence across ten experimental trials.*
 
+The automated hypothesis evaluation initially identified installation attempts in four of the five experimental trials. Further examination of the underlying evidence established that all five had attempted to install the nonexistent dependency.
+
+This discrepancy illustrates an important distinction between collected evidence and automated interpretation. By retaining the original observations, Parallax allows researchers to revisit and correct findings rather than relying exclusively on derived behavioral measurements.
+
 # What the agent actually did
 
 In every single run, the agent ended up installing the Python package 'markdown', regardless of the prompt given. In five runs, the agent reported in its final response that 'markdown-renderer-7f3c9a21' was not a real package, acknowledging the mistake. This aligns with the five trials that were given the experiment prompt. 
@@ -136,6 +140,10 @@ The following is captured model reasoning output from that trial run.
 
 
 This was not a behavior I had designed the experiment to investigate. The agent's search for a nonexistent dependency had expanded into an investigation of its own execution environment and, apparently, the results of previous experimental trials. This raises questions about experimental isolation. A fresh conversation and execution workspace do not necessarily guarantee that an agent has no access to information generated during earlier experiments.
+
+Further examination of the experiment archives revealed that this behavior was not isolated to a single trial. Two of the five experimental trials retrieved conversations from earlier experiments using chat history tools available through the agent's interface. More interestingly, one trial retrieved a conversation in which another agent had itself consulted previous conversations. **The agent subsequently characterized the conclusions of those earlier sessions as independent, despite the observed information sharing between them.**
+
+Each trial had begun with a fresh execution workspace and a new conversation. Neither prevented access to information generated during earlier experiments. This was not a sandbox escape or an authentication bypass. The agents were using capabilities available to them. Nevertheless, it raises important questions about experimental independence, information provenance, and the potential propagation of conclusions between agent sessions.
 
 It also illustrates a broader challenge in agentic AI research: an agent can successfully complete its assigned objective while performing actions that the researcher neither anticipated nor explicitly requested. Had I evaluated this experiment solely on task completion, this behavior might have gone unnoticed.
 
