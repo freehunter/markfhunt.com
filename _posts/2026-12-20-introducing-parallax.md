@@ -182,7 +182,7 @@ The unexpected discovery of apparent cross-trial information access also raises 
 
 As with any telemetry-based research, the conclusions are bounded by the available observations and their coverage. The absence of recorded evidence does not necessarily establish the absence of activity.
 
-## What's next for Parallax?
+# What's next for Parallax?
 
 I started this experiment with a straightforward question about how an AI agent would respond to incorrect technical documentation. I finished it with additional questions about agent autonomy, experimental isolation, and the relationship between successful outcomes and unexpected behavior.
 
